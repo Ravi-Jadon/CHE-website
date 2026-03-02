@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urgency of Climate Awareness</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+    <h1>🌍 Urgency of Climate Awareness</h1>
+    <button onclick="toggleDark()">🌙 Dark Mode</button>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#impact">Impact</a>
+    <a href="#stats">Statistics</a>
+    <a href="#action">Take Action</a>
+</nav>
+
+<section class="hero">
+    <h2>Act Before It's Too Late</h2>
+    <p>Climate change is the biggest threat to humanity.</p>
+    <button onclick="scrollToSection()">Learn More</button>
+</section>
+
+<section id="about" class="fade-in">
+    <h2>Why Awareness Matters?</h2>
+    <p>Global warming, deforestation, pollution and rising sea levels are accelerating rapidly.
+       Immediate action is necessary to protect future generations.</p>
+</section>
+
+<section id="impact" class="cards fade-in">
+    <div class="card">
+        <h3>🔥 Heatwaves</h3>
+        <p>Increasing global temperatures causing extreme heat events.</p>
+    </div>
+
+    <div class="card">
+        <h3>🌊 Floods</h3>
+        <p>Melting glaciers leading to sea level rise.</p>
+    </div>
+
+    <div class="card">
+        <h3>🌾 Food Crisis</h3>
+        <p>Climate affecting agriculture production.</p>
+    </div>
+</section>
+
+<section id="stats" class="fade-in">
+    <h2>Global Temperature Rise</h2>
+    <div class="counter" id="counter">0</div>
+    <p>°C since pre-industrial era</p>
+</section>
+
+<section id="action" class="fade-in">
+    <h2>Take Action</h2>
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button>Join Movement</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Climate Awareness Initiative</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
